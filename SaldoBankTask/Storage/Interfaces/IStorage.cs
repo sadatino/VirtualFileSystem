@@ -1,4 +1,4 @@
-﻿using SaldoBankTask.Cli;
+﻿using SaldoBankTask.Domain;
 
 namespace SaldoBankTask.Storage.Interfaces
 {

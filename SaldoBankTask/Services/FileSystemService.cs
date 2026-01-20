@@ -1,5 +1,4 @@
-﻿using SaldoBankTask.Cli;
-using SaldoBankTask.Domain;
+﻿using SaldoBankTask.Domain;
 using SaldoBankTask.Services.Intefaces;
 
 namespace SaldoBankTask.Services

@@ -1,14 +1,13 @@
-﻿using SaldoBankTask.Domain;
-using System.Text.Json.Serialization;
+﻿using System.Text.Json.Serialization;
 
-namespace SaldoBankTask.Cli
+namespace SaldoBankTask.Domain
 {
     public class VirtualFileSystem
     {
         public Folder RootFolder { get; set; }
 
         [JsonIgnore]
-        public Folder Current { get; set; } 
+        public Folder Current { get; set; }
 
         public VirtualFileSystem()
         {
